@@ -7,8 +7,6 @@ A free, fast screenshot tool for Windows 11. Press **Win + Shift + S** and snip.
 1. Download **[Snipline.exe](https://github.com/10xscales/snipline/releases/latest/download/Snipline.exe)**.
 2. Double-click it. That's it.
 
-If Windows says "Windows protected your PC", click **More info**, then **Run anyway** (the app isn't code-signed yet).
-
 Snipline runs in the background and starts with Windows. To change settings or quit, open Snipline from the Start menu.
 To update, download and double-click the new version. To uninstall, go to Settings > Apps > Snipline.
 
