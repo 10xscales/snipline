@@ -25,3 +25,7 @@ To update, download and double-click the new version. To uninstall, go to Settin
 
 Needs Rust and the Windows SDK. `cargo build --release`, then run `target\release\snipline.exe --portable`
 to try it without installing.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
